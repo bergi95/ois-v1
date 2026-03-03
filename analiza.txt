@@ -1,7 +1,7 @@
 Analitika naj odgovorita na naslednji vprašanji:
 - Glede na raziskave podjetja Forrester, koliko spletnih plačil je okvirno neuspešnih zaradi tehničnih težav ter kako problematiko naslavlja Adyen? (študent B)
 - Kako bi jedrnato razložili besedno zvezo "ustvarjalno uničenje" (angl. creative destruction)? (študent C)
-nvm, trenutno delam to svojemu lajfu. hehe
 
 Odgovora naj bodo podana v naslednji vrstici.
-Odgovora: <tukaj podajte odgovora> Tukaj je podan namisljen odgovor.
+Odgovora: 1. 10%
+          2. nvm, trenutno delam to svojemu lajfu. hehe
